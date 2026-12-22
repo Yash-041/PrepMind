@@ -47,7 +47,7 @@ Examples:
 
 Check that it doesn't show private data: real email addresses, other students' names, API keys, `.env` contents or browser bookmarks. Use a test account.
 
-Don't commit captures of textbook pages. NCERT pages carry a "not to be republished" notice, so show the app's sources panel instead.
+Captures of textbook pages (such as `03-ai-chat/01-citations-verification.png` and `02-citations-verification.png`) are there only to show a citation being checked against its source. Keep them to the cited page, and label them as NCERT material wherever they are shown.
 
 ## Showing screenshots in the root README
 

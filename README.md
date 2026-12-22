@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="frontend/public/favicon.svg" alt="PrepMind AI logo" width="88">
+<img src="docs/assets/prepmind-ai-logo.png" alt="PrepMind AI logo" width="160">
 
 # PrepMind AI
 
@@ -29,7 +29,7 @@ JEE aspirants spend hours on doubts and practice. Generic AI chatbots answer con
 
 PrepMind AI addresses both problems:
 
-- **Answers you can check.** The AI tutor searches the NCERT Class 11–12 Physics, Chemistry and Mathematics books, formula sheets and JEE Main previous-year papers. Every fact it takes from them is cited with the chapter and page.
+- **Answers you can check.** The AI tutor searches the NCERT Class 11–12 Physics, Chemistry and Mathematics books, formula sheets and JEE Main previous-year papers. When an answer draws on them, it cites the chapter and page, so the student can open the book and check.
 - **Practice that adapts.** Every answered question updates a per-chapter accuracy record. The Daily 20 set targets weak chapters first. Mock tests move between three difficulty levels based on results.
 - **Questions from the syllabus.** Mock-test questions are written from NCERT chapter passages by one language model, then solved independently by a second model. A question is kept only if both reach the same answer.
 
@@ -62,6 +62,17 @@ Email and password login with Google sign-in, password visibility toggle and a f
 Each fact taken from the textbook carries a numbered citation. The sources panel shows the chapter, page and the exact passage, so a student can check the answer against the book.
 
 ![Answer with textbook citations](docs/screenshots/03-ai-chat/01-streamed-answer-with-citations.png)
+
+#### Checking a citation against the textbook
+
+The two sources in the answer above, opened in the original NCERT Chemistry PDF (Chapter 6, *Equilibrium*). Source [1] is PDF page 18, where Le Chatelier's principle is introduced. Source [2] is PDF page 40, the chapter summary. The quoted passages in the sources panel come from these pages.
+
+<p>
+  <img src="docs/screenshots/03-ai-chat/01-citations-verification.png" alt="NCERT Chemistry Chapter 6, PDF page 18: Le Chatelier's principle" width="54%">
+  <img src="docs/screenshots/03-ai-chat/02-citations-verification.png" alt="NCERT Chemistry Chapter 6, PDF page 40: chapter summary" width="44%">
+</p>
+
+<sub>Textbook pages © NCERT, shown only to illustrate how a citation can be checked.</sub>
 
 The tutor stays within the JEE syllabus and redirects unrelated questions.
 
